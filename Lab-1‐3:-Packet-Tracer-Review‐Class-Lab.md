@@ -99,6 +99,9 @@ Properly saving router configurations so settings persist after reboot.
 
 Successful completion of the lab was confirmed by:
 
-A screenshot of a successful ping between the laptop and server.
+## Submit: screenshot of successful ping
+<img width="523" height="171" alt="Screenshot 2025-08-31 192419" src="https://github.com/user-attachments/assets/dd1b2fd5-a674-4806-8396-279fe9309bd4" />
 
-A screenshot of the HTTP packet details in simulation mode.
+## SUBMIT: Screenshot of Details of a HTTP packet
+<img width="765" height="165" alt="Screenshot 2025-08-31 193057" src="https://github.com/user-attachments/assets/8289b5ed-e1c8-40da-8349-1474620b64bb" />
+
