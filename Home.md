@@ -9,3 +9,5 @@ Welcome to the NET-330-01 Tech Journal
 ## Week 6
 
 [Lab 6-1 NAT Configuration - Static NAT](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-6%E2%80%901-NAT-Configuration-%E2%80%90-Static-NAT)
+
+[Lab 6-2: NAT & PAT Configuration](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-6%E2%80%902:-NAT-&-PAT-Configuration)
