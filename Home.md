@@ -20,3 +20,6 @@ Welcome to the NET-330-01 Tech Journal
 
 [9-1 Build-a-Network: Challenge 1
 ](https://github.com/JosephMayfield/NET-330-01/wiki/9%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1)
+
+[9-2 Build a Network Challenge 2- BGP
+](https://github.com/JosephMayfield/NET-330-01/wiki/9%E2%80%902-Build-a-Network-Challenge-2%E2%80%90-BGP)
