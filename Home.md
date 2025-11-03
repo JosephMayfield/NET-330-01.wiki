@@ -17,3 +17,6 @@ Welcome to the NET-330-01 Tech Journal
 [Lab 8-1B OSPF PT Activity](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-8%E2%80%901B-OSPF-PT-Activity)
 
 ## Week 11
+
+[9-1 Build-a-Network: Challenge 1
+](https://github.com/JosephMayfield/NET-330-01/wiki/9%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1)
