@@ -6,6 +6,8 @@ Welcome to the NET-330-01 Tech Journal
 
 ## Week 2
 
+[Lab 2-1: Subnet Design](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-2%E2%80%901:-Subnet-Design)
+
 [Lab 1-1: Simple Network Hardware lab](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-1%E2%80%901:-Simple-Network-Hardware-lab)
 
 ## Week 6
