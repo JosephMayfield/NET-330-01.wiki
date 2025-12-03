@@ -27,3 +27,7 @@ Welcome to the NET-330-01 Tech Journal
 
 [9-2 Build a Network Challenge 2- BGP
 ](https://github.com/JosephMayfield/NET-330-01/wiki/9%E2%80%902-Build-a-Network-Challenge-2%E2%80%90-BGP)
+
+## Week 12
+
+[Homework Lab 11-1 Cisco Access-List Assignment](https://github.com/JosephMayfield/NET-330-01/wiki/Homework-Lab-11%E2%80%901-Cisco-Access%E2%80%90List-Assignment)
