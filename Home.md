@@ -10,6 +10,8 @@ Welcome to the NET-330-01 Tech Journal
 
 [Lab 2-1: Subnet Design](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-2%E2%80%901:-Subnet-Design)
 
+## Week 4
+
 ## Week 6
 
 [Lab 6-1 NAT Configuration - Static NAT](https://github.com/JosephMayfield/NET-330-01/wiki/Lab-6%E2%80%901-NAT-Configuration-%E2%80%90-Static-NAT)
